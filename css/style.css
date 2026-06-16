@@ -1,0 +1,19 @@
+h1 {
+    /* AS melhores fontes para site é fonte sem serifa*/
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h2 {
+    /*color - aplica uma cor no texto do elemento selecionado */
+    color: #d4a64f;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+section {
+    /* background-color - aplica uma cor de fundo no elemento selecionado*/
+    background-color: white;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+}
